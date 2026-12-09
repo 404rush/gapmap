@@ -247,7 +247,8 @@ scripts/mock-ai.mjs         offline stand-in for Gemini and Tavily
 
 ## Credits
 
-Built by **Arush Giri**· ﹏𓊝﹏
+Built by **Arush**· ﹏𓊝﹏
+If you find a bug, have a suggestion or have an idea, email me at [rush.outward120@passinbox.com](mailto:rush.outward120@passinbox.com).
 
 Fonts: Archivo and Newsreader (SIL Open Font License, via Fontsource), and a two-glyph subset of Noto Sans for the signature (SIL OFL, see `public/fonts/OFL-Noto.txt`). Icons: Lucide (ISC).
 
